@@ -1,0 +1,10 @@
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+crash.log
+
+# Bicep
+*.bicep
+*.json
